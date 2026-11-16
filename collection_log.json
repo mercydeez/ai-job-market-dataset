@@ -1,18 +1,20 @@
 {
-  "timestamp": "2026-11-09T14:27:10.721848+00:00",
-  "completed_at": "2026-11-09T14:32:56.837542+00:00",
-  "total_jobs_collected": 7560,
+  "timestamp": "2026-11-16T14:03:50.246242+00:00",
+  "completed_at": "2026-11-16T14:13:02.470359+00:00",
+  "total_jobs_collected": 7381,
   "jobs_per_source": {
-    "Adzuna": 7305,
-    "USAJobs": 255
+    "Adzuna": 7155,
+    "USAJobs": 226
   },
   "jobs_per_country": {
-    "United States": 2055,
-    "United Kingdom": 1474,
-    "Canada": 1468,
-    "Germany": 1293,
-    "Australia": 1270
+    "United States": 1876,
+    "United Kingdom": 1481,
+    "Canada": 1480,
+    "Australia": 1273,
+    "Germany": 1271
   },
-  "errors_count": 0,
-  "errors": []
+  "errors_count": 1,
+  "errors": [
+    "Adzuna error [us | LLM Engineer | page 2]: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/2?app_id=7a4be198&app_key=1dfc9319f8c2008c220c80cae71072aa&what=LLM+Engineer&results_per_page=50"
+  ]
 }
