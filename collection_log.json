@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-11-23T16:34:17.520783+00:00",
-  "completed_at": "2026-11-23T16:38:48.480967+00:00",
-  "total_jobs_collected": 7544,
+  "timestamp": "2026-11-30T17:30:19.618316+00:00",
+  "completed_at": "2026-11-30T17:35:04.694378+00:00",
+  "total_jobs_collected": 7511,
   "jobs_per_source": {
-    "Adzuna": 7292,
-    "USAJobs": 252
+    "Adzuna": 7269,
+    "USAJobs": 242
   },
   "jobs_per_country": {
-    "United States": 2052,
-    "United Kingdom": 1475,
-    "Canada": 1446,
-    "Germany": 1287,
-    "Australia": 1284
+    "United States": 2042,
+    "United Kingdom": 1476,
+    "Canada": 1447,
+    "Germany": 1275,
+    "Australia": 1271
   },
   "errors_count": 0,
   "errors": []
